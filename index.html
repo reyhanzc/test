@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Sayangku ❤️🎂🎵</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Audio Background -->
+    <audio id="birthdaySong" loop>
+        <source src="birthday-song.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="container">
+        <!-- Header dengan Kontrol Musik -->
+        <div class="header">
+            <button id="musicToggle" class="music-btn">
+                <i class="fas fa-music"></i>
+            </button>
+            <h1 class="main-title">Happy Birthday <span class="love-name">Sayangku</span> ❤️</h1>
+        </div>
+
+        <!-- Section Kue & Foto -->
+        <div class="cake-section">
+            <div class="cake-container">
+                <div class="cake">
+                    <div class="plate"></div>
+                    <div class="layer layer1"></div>
+                    <div class="layer layer2"></div>
+                    <div class="layer layer3"></div>
+                    <div class="candles">
+                        <div class="candle"><div class="flame"></div></div>
+                        <div class="candle"><div class="flame"></div></div>
+                        <div class="candle"><div class="flame"></div></div>
+                    </div>
+                </div>
+                <button class="blow-btn" onclick="blowCandles()">
+                    <i class="fas fa-wind"></i> Tiup Lilin!
+                </button>
+            </div>
+
+            <!-- Galeri Foto -->
+            <div class="photo-gallery">
+                <h2>Kenangan Kita 💕</h2>
+                <div class="photos-grid" id="photoGrid">
+                    <!-- Foto akan dimuat via JS -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Section Game -->
+        <div class="game-section">
+            <h2>🎮 Main Game Yuk!</h2>
+            <div class="game-container">
+                <canvas id="memoryGame" width="400" height="400"></canvas>
+                <div class="game-info">
+                    <p>Poin: <span id="score">0</span></p>
+                    <p>Best Score: <span id="bestScore">0</span></p>
+                    <button id="newGame" onclick="newGame()">Game Baru</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section Pesan Cinta -->
+        <div class="love-section">
+            <button class="love-btn" onclick="showLoveMessage()">
+                💝 Pesan Spesial 💝
+            </button>
+            <div id="loveMessage" class="love-message hidden">
+                <div class="hearts-rain"></div>
+                <h3>Selamat Ulang Tahun Cintaku! 🎉</h3>
+                <p>Kamu adalah alasan aku bahagia setiap hari 💕</p>
+                <p>Semoga umurmu panjang dan bahagia selalu bersamaku ya! 🌹</p>
+                <p><strong>Aku cinta kamu forever & always ❤️</strong></p>
+            </div>
+        </div>
+
+        <!-- Navigasi -->
+        <div class="nav">
+            <button onclick="scrollToSection('cake-section')"><i class="fas fa-birthday-cake"></i></button>
+            <button onclick="scrollToSection('photo-gallery')"><i class="fas fa-images"></i></button>
+            <button onclick="scrollToSection('game-section')"><i class="fas fa-gamepad"></i></button>
+            <button onclick="scrollToSection('love-section')"><i class="fas fa-heart"></i></button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
